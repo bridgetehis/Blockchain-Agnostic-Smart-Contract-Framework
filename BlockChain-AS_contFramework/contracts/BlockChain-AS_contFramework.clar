@@ -243,7 +243,6 @@
     )
   )
 )
-
 ;; Balance management functions
 (define-public (deposit-to-chain (chain-identifier uint) (amount uint))
   (let 

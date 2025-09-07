@@ -151,7 +151,6 @@
     )
   )
 )
-
 ;; Cross-chain operation functions
 (define-public (initiate-cross-chain-transfer
   (to-chain uint)

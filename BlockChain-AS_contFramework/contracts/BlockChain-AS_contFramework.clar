@@ -332,7 +332,6 @@
     )
   )
 )
-
 ;; Emergency functions
 (define-public (pause-contract)
   (begin
